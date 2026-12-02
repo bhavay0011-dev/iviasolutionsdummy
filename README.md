@@ -119,7 +119,7 @@ So you can see which campaign produced each lead, even before analytics is set u
 
 ## Shared with Bidvista for now
 
-- **Email:** `connect@bidvista.org` is used everywhere on the site, in Ivvy and in Ivvy's answers.
+- **Email:** `connect@iviasolutions.in` is used everywhere on the site, in Ivvy and in Ivvy's answers.
 - **Forms:** contact, waitlist and Ivvy leads all go to the same Formspree inbox as Bidvista (`xykngvlj`). Each email's subject says where it came from, for example "New ivia solutions enquiry", "Bidvista early access" or "New ivia chat lead".
 
 ## Contents

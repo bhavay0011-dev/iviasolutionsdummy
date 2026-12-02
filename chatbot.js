@@ -14,7 +14,7 @@ var IVIA_CHAT = {
   AI_URL: 'https://ivia-chat.bhavay0011.workers.dev',                                     // e.g. 'https://ivia-chat.your-name.workers.dev'
   LEAD_FORM: 'https://ivia-chat.bhavay0011.workers.dev/lead',   // where leads captured in the chat are sent
   WHATSAPP: '918607070505',                       // country code + number, digits only
-  EMAIL: 'connect@bidvista.org',
+  EMAIL: 'connect@iviasolutions.in',
   NUDGE_AFTER_SECONDS: 10                         // small "ask me" bubble once per visit; 0 = never
 };
 
@@ -24,7 +24,7 @@ var IVIA_CHAT = {
   var C = IVIA_CHAT, D = document, W = window;
   if (W.__ivc) return; W.__ivc = 1;
   var SRC = (D.currentScript && D.currentScript.src) || 'chatbot.js';
-  var KB_URL = SRC.replace(/chatbot\.js(\?.*)?$/, 'chat-kb.js') + '?v=4';
+  var KB_URL = SRC.replace(/chatbot\.js(\?.*)?$/, 'chat-kb.js') + '?v=5';
 
   function start() {
   var body = D.body;
