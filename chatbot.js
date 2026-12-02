@@ -24,7 +24,7 @@ var IVIA_CHAT = {
   var C = IVIA_CHAT, D = document, W = window;
   if (W.__ivc) return; W.__ivc = 1;
   var SRC = (D.currentScript && D.currentScript.src) || 'chatbot.js';
-  var KB_URL = SRC.replace(/chatbot\.js(\?.*)?$/, 'chat-kb.js') + '?v=3';
+  var KB_URL = SRC.replace(/chatbot\.js(\?.*)?$/, 'chat-kb.js') + '?v=4';
 
   function start() {
   var body = D.body;

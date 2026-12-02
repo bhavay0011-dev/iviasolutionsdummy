@@ -133,6 +133,14 @@ var IVIA_TRACKING = {
   }
   W.ivTrack = ivTrack;
   ivTrack('page_content', { page: page, label: page });
+  // first-party visit log for the admin page (city comes from Cloudflare; no IP or cookie is stored)
+  try {
+    if (location.protocol !== 'file:' && get(SS, 'iv_debug') !== '1') {
+      var hb = JSON.stringify({ p: location.pathname, r: (lastT && lastT.utm_source) || '' }), HU = 'https://ivia-chat.bhavay0011.workers.dev/hit';
+      if (navigator.sendBeacon) navigator.sendBeacon(HU, new Blob([hb], { type: 'text/plain' }));
+      else fetch(HU, { method: 'POST', body: hb, keepalive: true, mode: 'no-cors' });
+    }
+  } catch (e) {}
 
   /* ---------------- debug panel (?debug_tracking=1) ---------------- */
   if (q.debug_tracking === '1') put(SS, 'iv_debug', '1');

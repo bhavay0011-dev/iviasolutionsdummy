@@ -1022,3 +1022,20 @@ a.svc:hover{border-color:rgba(255,90,31,.4)}
 .sister-m .sd:after{content:"";position:absolute;inset:0;border-radius:50%;background:#5b6cff;animation:sdPulse 1.8s ease-out infinite}}
 #overlay a.big.sister .t{background:linear-gradient(90deg,#8f9bff,#c3c9ff);-webkit-background-clip:text;background-clip:text;color:transparent}
 @media (prefers-reduced-motion:reduce){.sister-m .sd:after{animation:none}}
+
+/* breathing room: looser headings and body copy on every screen */
+body{line-height:1.7}
+p,li{letter-spacing:.005em}
+h1,h2,h3,h4{letter-spacing:-.02em}
+.hero h1,.phero h1,.art-hero h1{letter-spacing:-.025em;line-height:1.02}
+.title{line-height:1.04}
+.cine .l1 h2,.cta-in h2{line-height:.98;letter-spacing:-.025em}
+.case h3,.live h3,.post.feat h4,.prose h2{line-height:1.12}
+.prose h2,.prose h3{letter-spacing:-.015em}
+#overlay a.big{letter-spacing:-.03em;line-height:1.08}
+@media(max-width:600px){.hero h1,.phero h1,.art-hero h1,.title{line-height:1.08}}
+.home-m{display:none}
+@media(max-width:900px){.home-m{display:inline-grid;place-items:center;width:40px;height:40px;border-radius:50%;border:1px solid rgba(255,255,255,.5);color:#fff;margin-left:auto;margin-right:10px}.home-m+.sister-m{margin-left:0}}
+
+/* 11 service cards: card 10 and 11 share the last row */
+@media (min-width:981px){.svc-grid.nine .svc:nth-child(10){grid-column:auto;min-height:300px}.svc-grid.nine .svc:nth-child(11){grid-column:span 2}}
