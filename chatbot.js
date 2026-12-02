@@ -254,7 +254,7 @@ var IVIA_CHAT = {
     var msgs = hist.filter(function (m) { return m.r === 'u' || m.r === 'b'; }).slice(-12).map(function (m) { return { role: m.r === 'u' ? 'user' : 'assistant', content: plain(m.t).slice(0, 1500) }; });
     var ctl = W.AbortController ? new AbortController() : null, to = setTimeout(function () { ctl && ctl.abort(); }, 25000);
     return fetch(AI, { method: 'POST', headers: { 'Content-Type': 'application/json' }, signal: ctl ? ctl.signal : undefined,
-      body: JSON.stringify({ persona: persona, page: { path: location.pathname, title: D.title, service: svc }, messages: msgs, context: context(text) }) })
+      body: JSON.stringify({ persona: persona, page: { path: location.pathname, title: D.title, service: svc }, messages: msgs, context: context(text), vid: (function () { try { return localStorage.getItem('iv_vid') || ''; } catch (e) { return ''; } })() }) })
       .then(function (r) { clearTimeout(to); if (!r.ok) throw new Error('http ' + r.status); return r.json(); })
       .then(function (j) {
         if (!j || typeof j.reply !== 'string' || !j.reply.trim()) throw new Error('empty');

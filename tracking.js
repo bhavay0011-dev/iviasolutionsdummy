@@ -136,7 +136,9 @@ var IVIA_TRACKING = {
   // first-party visit log for the admin page (city comes from Cloudflare; no IP or cookie is stored)
   try {
     if (location.protocol !== 'file:' && get(SS, 'iv_debug') !== '1') {
-      var hb = JSON.stringify({ p: location.pathname, r: (lastT && lastT.utm_source) || '' }), HU = 'https://ivia-chat.bhavay0011.workers.dev/hit';
+      var vid = get(LS, 'iv_vid'); // anonymous random visitor ID so the admin page can count people, not just page views
+      if (!/^[a-z0-9]{8,16}$/.test(vid || '')) { vid = (Math.random().toString(36).slice(2) + Math.random().toString(36).slice(2)).replace(/[^a-z0-9]/g, '').slice(0, 12); put(LS, 'iv_vid', vid); }
+      var hb = JSON.stringify({ p: location.pathname, r: (lastT && lastT.utm_source) || '', u: vid }), HU = 'https://ivia-chat.bhavay0011.workers.dev/hit';
       if (navigator.sendBeacon) navigator.sendBeacon(HU, new Blob([hb], { type: 'text/plain' }));
       else fetch(HU, { method: 'POST', body: hb, keepalive: true, mode: 'no-cors' });
     }
