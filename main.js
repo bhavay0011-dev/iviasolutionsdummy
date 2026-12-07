@@ -1,5 +1,5 @@
 /* =====================================================================
-   ivia solutions — motion + interactions (shared by every page)
+   ivia marketing — motion + interactions (shared by every page)
    Requires: three r128, gsap 3.12 + ScrollTrigger, lenis (all optional;
    the page stays usable if any fail to load)
    ===================================================================== */

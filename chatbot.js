@@ -1,5 +1,5 @@
 /* =====================================================================
-   ivia solutions — website chat assistant (loaded on every page)
+   ivia marketing — website chat assistant (loaded on every page)
 
    HOW IT WORKS
    • Out of the box it answers from ivia's own knowledge base (chat-kb.js):
@@ -24,7 +24,7 @@ var IVIA_CHAT = {
   var C = IVIA_CHAT, D = document, W = window;
   if (W.__ivc) return; W.__ivc = 1;
   var SRC = (D.currentScript && D.currentScript.src) || 'chatbot.js';
-  var KB_URL = SRC.replace(/chatbot\.js(\?.*)?$/, 'chat-kb.js') + '?v=7';
+  var KB_URL = SRC.replace(/chatbot\.js(\?.*)?$/, 'chat-kb.js') + '?v=8';
 
   function start() {
   var body = D.body;
@@ -40,10 +40,10 @@ var IVIA_CHAT = {
   var HK = 'ivc_hist_' + persona;
 
   var PERS = {
-    ivia: { name: 'Ivvy <em>by ivia solutions</em>', short: 'Ivvy', av: '<span class="eyes"><i></i><i></i></span>', avc: '',
+    ivia: { name: 'Ivvy <em>by ivia marketing</em>', short: 'Ivvy', av: '<span class="eyes"><i></i><i></i></span>', avc: '',
       hello: "Hi! I'm **Ivvy**, ivia's assistant. Ask me anything about our services, pricing, results or Bidvista, or tell me what you're trying to grow.",
       ph: 'Ask Ivvy about ads, pricing, Bidvista…', tip: "Hi, I'm Ivvy 👋 Questions about ads, pricing or Bidvista? Ask me." },
-    bidvista: { name: 'Ivvy <em>by ivia solutions</em>', short: 'Ivvy', av: '<span class="eyes"><i></i><i></i></span>', avc: '',
+    bidvista: { name: 'Ivvy <em>by ivia marketing</em>', short: 'Ivvy', av: '<span class="eyes"><i></i><i></i></span>', avc: '',
       hello: "Hi! I'm **Ivvy**, ivia's assistant. On this page I can tell you about Bidvista, explain ACOS, TACOS and bids, run the bid formulas for you, or add you to early access.",
       ph: 'Ask Ivvy about Bidvista, ACOS, bids…', tip: "Hi, I'm Ivvy 👋 Ask me about Bidvista or your Amazon numbers." }
   };

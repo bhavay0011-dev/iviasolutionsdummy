@@ -1,6 +1,6 @@
-# ivia solutions website (v3)
+# ivia marketing website (v3)
 
-Static website for **ivia solutions** (a brand of IVIA Marketing Solutions LLP). It works on GitHub Pages or any static host, and it also opens straight from a folder on your computer for previewing.
+Static website for **ivia marketing** (a brand of IVIA Marketing Solutions LLP). It works on GitHub Pages or any static host, and it also opens straight from a folder on your computer for previewing.
 
 **New in v3**
 - **Bidvista by ivia**, ivia's marketplace AI (early access), is at `bidvista.html`. Visitors who type `iviasolutions.in/bidvista` land there automatically.
@@ -21,7 +21,7 @@ Static website for **ivia solutions** (a brand of IVIA Marketing Solutions LLP).
 
 1. Open the **iviasolutionsdummy** repository and choose **Add file → Upload files**.
 2. Drag in **all the files in this folder** (there are no sub-folders) and commit. Files with the same name are replaced. Nothing needs deleting.
-3. That's it. The `CNAME` file keeps the domain as **www.iviasolutions.in**, and the DNS you already set up keeps working.
+3. That's it. The `CNAME` file keeps the domain as **marketing.iviasolutions.in**, and the DNS you already set up keeps working.
 
 ## Tracking
 
@@ -31,7 +31,7 @@ Tracking is **already switched on** with the same IDs as Bidvista:
 - Clarity: `vr3gfchndq`
 
 Both websites therefore report into the same accounts. To tell them apart:
-- **GA4:** add the *Hostname* dimension, or a comparison, where `www.iviasolutions.in` is ivia and `bidvista.org` is Bidvista.
+- **GA4:** add the *Hostname* dimension, or a comparison, where `marketing.iviasolutions.in` is ivia and `bidvista.org` is Bidvista.
 - **Clarity:** filter by URL.
 - **Meta:** if Events Manager ever shows *Traffic permissions* blocking a domain, add `iviasolutions.in` to the allow list.
 
@@ -50,7 +50,7 @@ Any tag left empty stays switched off. Google Ads and GTM are empty for now.
 
 ### Check it works
 
-Add `?debug_tracking=1` to any address, for example `https://www.iviasolutions.in/?debug_tracking=1`.
+Add `?debug_tracking=1` to any address, for example `https://marketing.iviasolutions.in/?debug_tracking=1`.
 
 - A panel appears bottom-left showing every event as it fires and which tools received it.
 - It stays on while you browse. `?debug_tracking=0` turns it off.
@@ -120,7 +120,7 @@ So you can see which campaign produced each lead, even before analytics is set u
 ## Shared with Bidvista for now
 
 - **Email:** `connect@iviasolutions.in` is used everywhere on the site, in Ivvy and in Ivvy's answers.
-- **Forms:** contact, waitlist and Ivvy leads all go to the same Formspree inbox as Bidvista (`xykngvlj`). Each email's subject says where it came from, for example "New ivia solutions enquiry", "Bidvista early access" or "New ivia chat lead".
+- **Forms:** contact, waitlist and Ivvy leads all go to the same Formspree inbox as Bidvista (`xykngvlj`). Each email's subject says where it came from, for example "New ivia marketing enquiry", "Bidvista early access" or "New ivia chat lead".
 
 ## Contents
 

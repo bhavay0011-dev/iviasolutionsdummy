@@ -1,5 +1,5 @@
 /* =====================================================================
-   ivia solutions — analytics, ad tracking & measurement (every page)
+   ivia marketing — analytics, ad tracking & measurement (every page)
 
    HOW TO TURN TRACKING ON
    1. Paste your IDs between the quotes below.
@@ -8,7 +8,7 @@
 
    HOW TO CHECK IT WORKS
    Open any page with ?debug_tracking=1 on the end of the address, e.g.
-   https://www.iviasolutions.in/?debug_tracking=1
+   https://marketing.iviasolutions.in/?debug_tracking=1
    A panel appears bottom-left listing every event as it fires and which
    tools received it. It stays on while you browse; ?debug_tracking=0
    switches it off.

@@ -1039,3 +1039,9 @@ h1,h2,h3,h4{letter-spacing:-.02em}
 
 /* 11 service cards: card 10 and 11 share the last row */
 @media (min-width:981px){.svc-grid.nine .svc:nth-child(10){grid-column:auto;min-height:300px}.svc-grid.nine .svc:nth-child(11){grid-column:span 2}}
+
+/* sister companies in the menu: a smaller second group so the list fits one screen */
+#overlay a.big.sister{font-size:clamp(26px,min(4.4vw,5.2vh),60px);letter-spacing:-.03em;line-height:1.12}
+#overlay li:not(:has(.sister)) + li:has(.sister){margin-top:.5em}
+@media (max-width:900px){#overlay{justify-content:safe center}}
+@media (min-width:901px){#overlay{padding-top:84px;padding-bottom:16px}#overlay a.big{font-size:clamp(38px,min(9vw,9.2vh),132px)}}
