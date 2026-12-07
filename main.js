@@ -8,6 +8,7 @@
 
 const touch = matchMedia('(hover: none)').matches;
 const small = innerWidth < 760;
+/* Reduce Motion (also switched on by Android battery saver): only smooth scroll is skipped, fades and the hero still play */
 const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
 const $ = (s, r = document) => r.querySelector(s);
 const $$ = (s, r = document) => [...r.querySelectorAll(s)];
@@ -30,7 +31,7 @@ const palettes = [
   [[.05, .035, .03], [.45, .14, .04], [1, .72, .5]]
 ];
 (function initGL() {
-  if (typeof THREE === 'undefined' || reduce) return;
+  if (typeof THREE === 'undefined') return;
   const canvas = $('#gl'); if (!canvas) return;
   let renderer;
   try { renderer = new THREE.WebGLRenderer({ canvas, antialias: true, alpha: true }); } catch (e) { return; }
@@ -148,7 +149,7 @@ function splitChars(el) {
 const SCR = 'ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789%₹×#';
 function scramble(el, final, dur = 600) {
   if (!el) return;
-  final = final ?? el.dataset.final ?? el.textContent; el.dataset.final = final;
+  if (final == null) final = el.dataset.final == null ? el.textContent : el.dataset.final; el.dataset.final = final;
   const start = performance.now();
   (function f(n) {
     const p = Math.min((n - start) / dur, 1); let s = '';
@@ -351,7 +352,7 @@ const loader = $('#loader');
 let seen = false;
 try { seen = sessionStorage.getItem('bv_seen') === '1'; sessionStorage.setItem('bv_seen', '1'); } catch (e) {}
 const intro = gsap.timeline({ delay: .1 });
-if (loader && !seen && !reduce) {
+if (loader && !seen) {
   if (curtain) gsap.set(curtain, { display: 'none' });
   const ldNum = $('#ldNum'), cnt = { v: 0 };
   intro.to(cnt, { v: 100, duration: 2, ease: 'power3.inOut', onUpdate: () => { ldNum.textContent = String(Math.round(cnt.v)).padStart(3, '0'); } })
@@ -864,7 +865,7 @@ function initConsoles() {
       if (G) G.from(m, { y: 24, opacity: 0, scale: .96, transformOrigin: u ? '100% 100%' : '0% 100%', duration: .55, ease: 'back.out(1.6)' });
       return m;
     };
-    if (reduce || !('IntersectionObserver' in window)) { lines.forEach(add); return; }
+    if (!('IntersectionObserver' in window)) { lines.forEach(add); return; }
     let i = 0, running = false, visible = false;
     new IntersectionObserver(es => { visible = es[0].isIntersecting; if (visible && !running) step(); }, { threshold: .2 }).observe(cn);
     function step() {
@@ -958,7 +959,7 @@ function initMMM() {
       touched(); if (!bestV) return;
       const tgt = bestV, st = {}; nums.forEach(n => st[n.dataset.ch] = parseFloat(n.value) || 0);
       const apply = p => { nums.forEach(n => { const k = n.dataset.ch, x = Math.round((st[k] + (tgt[k] - st[k]) * p) * 20) / 20; n.value = x; const r = $(`input[data-chr="${k}"]`, lab); r.value = x; fill(r); }); run(); };
-      if (G && !reduce) { const o = { p: 0 }; G.to(o, { p: 1, duration: 1, ease: 'power3.inOut', onUpdate: () => apply(o.p) }); } else apply(1);
+      if (G) { const o = { p: 0 }; G.to(o, { p: 1, duration: 1, ease: 'power3.inOut', onUpdate: () => apply(o.p) }); } else apply(1);
     });
     run();
     if (G) G.from($$('.ml-curves path', lab), { strokeDashoffset: 900, strokeDasharray: 900, duration: 1.8, stagger: .2, ease: 'power3.out', clearProps: 'strokeDasharray,strokeDashoffset', scrollTrigger: { trigger: lab, start: 'top 75%' } });

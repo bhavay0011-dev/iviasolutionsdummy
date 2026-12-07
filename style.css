@@ -540,7 +540,7 @@ footer .soc a:hover{background:var(--accent);border-color:var(--accent);color:#0
 footer .soc svg{width:18px;height:18px;stroke:currentColor;fill:none;stroke-width:1.7}
 
 /* reduced motion */
-@media (prefers-reduced-motion:reduce){body:after{animation:none}#gl{display:none}}
+@media (prefers-reduced-motion:reduce){body:after{animation:none}}
 
 /* fixes */
 .hero > .wrap,.phero > .wrap,.art-hero > .wrap{width:100%}
