@@ -1046,24 +1046,6 @@ h1,h2,h3,h4{letter-spacing:-.02em}
 @media (max-width:900px){#overlay{justify-content:safe center}}
 @media (min-width:901px){#overlay{padding-top:84px;padding-bottom:16px}#overlay a.big{font-size:clamp(38px,min(9vw,9.2vh),132px)}}
 
-/* IVIA group switcher (same on all four sites) */
-.ivg{position:fixed;left:14px;bottom:14px;z-index:9990;font:500 13px/1.25 system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;color:#fff;text-transform:none;letter-spacing:0}
-.ivg summary{list-style:none;cursor:pointer;position:relative;display:flex;align-items:center;gap:8px;min-height:44px;padding:0 16px 0 14px;border-radius:999px;background:linear-gradient(135deg,#4f6bff,#7b5cff);border:1px solid rgba(255,255,255,.45);box-shadow:0 8px 28px rgba(79,107,255,.55),0 0 0 4px rgba(79,107,255,.18);font-weight:650;user-select:none}
-.ivg summary:before{content:"";position:absolute;inset:-5px;border-radius:inherit;border:2px solid rgba(123,140,255,.7);animation:ivgPulse 2.8s ease-out infinite;pointer-events:none}
-@keyframes ivgPulse{0%{opacity:.9;transform:scale(.96)}80%,100%{opacity:0;transform:scale(1.18)}}
-.ivg[open] summary:before{animation:none;opacity:0}
-@media (prefers-reduced-motion:reduce){.ivg summary:before{animation:none;opacity:0}}
-.ivg summary::-webkit-details-marker{display:none}
-.ivg summary .ivg-d{width:8px;height:8px;border-radius:50%;background:#fff;box-shadow:10px 0 0 #fff;margin-right:10px}
-.ivg summary svg{width:14px;height:14px;fill:none;stroke:currentColor;stroke-width:2;transition:transform .25s}
-.ivg[open] summary svg{transform:rotate(180deg)}
-.ivg summary:focus-visible,.ivg a:focus-visible{outline:2px solid #8fb0ff;outline-offset:2px}
-.ivg-m{position:absolute;left:0;bottom:calc(100% + 8px);width:min(290px,calc(100vw - 28px));padding:6px;border-radius:14px;background:rgba(12,14,20,.97);border:1px solid rgba(255,255,255,.14);box-shadow:0 14px 40px rgba(0,0,0,.35)}
-.ivg-m a{display:block;padding:10px 12px;border-radius:9px;color:#fff;text-decoration:none;font-weight:600}
-.ivg-m a small{display:block;color:#9aa3b2;font-size:12px;font-weight:400;margin-top:2px}
-.ivg-m a:hover{background:rgba(255,255,255,.08)}
-.ivg-m a[aria-current]{background:rgba(79,107,255,.2)}
-@media print{.ivg{display:none}}
 
 /* IVIA Mix showcase (MMM page) */
 .mx-shell{margin-top:56px;border-radius:24px;padding:clamp(16px,3vw,32px);background:linear-gradient(160deg,rgba(30,28,26,.92),rgba(12,11,11,.96));border:1px solid rgba(255,255,255,.12);box-shadow:0 50px 140px -50px rgba(255,90,31,.5)}
@@ -1122,3 +1104,26 @@ h1,h2,h3,h4{letter-spacing:-.02em}
 
 /* phone: long hero button labels get the full row */
 @media (max-width:600px){.phero .cta-row{grid-template-columns:1fr}}
+
+/* IVIA group switcher (same on all four sites) */
+.ivg{position:fixed;left:14px;bottom:14px;z-index:9990;font:500 13px/1.25 system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;color:#fff;text-transform:none;letter-spacing:0}
+.ivg summary{list-style:none;cursor:pointer;position:relative;display:flex;align-items:center;gap:8px;min-height:44px;padding:0 16px 0 14px;border-radius:999px;background:linear-gradient(135deg,#4f6bff,#7b5cff);border:1px solid rgba(255,255,255,.45);box-shadow:0 8px 28px rgba(79,107,255,.55),0 0 0 4px rgba(79,107,255,.18);font-weight:650;user-select:none}
+.ivg summary:before{content:"";position:absolute;inset:-5px;border-radius:inherit;border:2px solid rgba(123,140,255,.7);animation:ivgPulse 2.8s ease-out infinite;pointer-events:none}
+@keyframes ivgPulse{0%{opacity:.9;transform:scale(.96)}80%,100%{opacity:0;transform:scale(1.18)}}
+.ivg[open] summary:before{animation:none;opacity:0}
+@media (prefers-reduced-motion:reduce){.ivg summary:before{animation:none;opacity:0}}
+.ivg summary::-webkit-details-marker{display:none}
+.ivg summary .ivg-d{width:8px;height:8px;border-radius:50%;background:#fff;box-shadow:10px 0 0 #fff;margin-right:10px}
+.ivg summary svg{width:14px;height:14px;fill:none;stroke:currentColor;stroke-width:2;transition:transform .25s}
+.ivg[open] summary svg{transform:rotate(180deg)}
+.ivg summary:focus-visible,.ivg a:focus-visible{outline:2px solid #8fb0ff;outline-offset:2px}
+.ivg-m{position:absolute;left:0;bottom:calc(100% + 8px);width:min(290px,calc(100vw - 28px));padding:6px;border-radius:14px;background:rgba(12,14,20,.97);border:1px solid rgba(255,255,255,.14);box-shadow:0 14px 40px rgba(0,0,0,.35)}
+.ivg-m a{display:block;padding:10px 12px;border-radius:9px;color:#fff;text-decoration:none;font-weight:600}
+.ivg-m a small{display:block;color:#9aa3b2;font-size:12px;font-weight:400;margin-top:2px}
+.ivg-m a:hover{background:rgba(255,255,255,.08)}
+.ivg-m a[aria-current]{background:rgba(79,107,255,.2)}
+.ivg-m a.ivg-h{margin-bottom:6px;padding:12px;background:linear-gradient(135deg,rgba(79,107,255,.32),rgba(123,92,255,.22));border:1px solid rgba(143,176,255,.35);font-size:15px}
+.ivg-m a.ivg-h small:first-child{margin:0 0 3px;color:#b9c6ff;font-size:10.5px;letter-spacing:.08em;text-transform:uppercase}
+.ivg-m a.ivg-h:hover{background:linear-gradient(135deg,rgba(79,107,255,.45),rgba(123,92,255,.32))}
+.ivg-l{margin:4px 12px 2px;color:#7f8899;font-size:10.5px;letter-spacing:.08em;text-transform:uppercase}
+@media print{.ivg{display:none}}
