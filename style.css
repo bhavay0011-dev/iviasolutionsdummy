@@ -1126,4 +1126,6 @@ h1,h2,h3,h4{letter-spacing:-.02em}
 .ivg-m a.ivg-h small:first-child{margin:0 0 3px;color:#b9c6ff;font-size:10.5px;letter-spacing:.08em;text-transform:uppercase}
 .ivg-m a.ivg-h:hover{background:linear-gradient(135deg,rgba(79,107,255,.45),rgba(123,92,255,.32))}
 .ivg-l{margin:4px 12px 2px;color:#7f8899;font-size:10.5px;letter-spacing:.08em;text-transform:uppercase}
+/* ivg phone: smaller pill so it does not crowd the page */
+@media (max-width:600px){.ivg{left:10px;bottom:10px;font-size:12px}.ivg summary{min-height:36px;padding:0 12px 0 11px;gap:6px;box-shadow:0 6px 18px rgba(79,107,255,.4)}.ivg summary:before{display:none}.ivg summary .ivg-d{width:6px;height:6px;box-shadow:8px 0 0 #fff;margin-right:8px}.ivg summary svg{width:12px;height:12px}}
 @media print{.ivg{display:none}}
