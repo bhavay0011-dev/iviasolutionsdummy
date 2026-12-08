@@ -34,8 +34,8 @@ const palettes = [
   if (typeof THREE === 'undefined') return;
   const canvas = $('#gl'); if (!canvas) return;
   let renderer;
-  try { renderer = new THREE.WebGLRenderer({ canvas, antialias: true, alpha: true }); } catch (e) { return; }
-  renderer.setPixelRatio(Math.min(devicePixelRatio, small ? 1.5 : 2));
+  try { renderer = new THREE.WebGLRenderer({ canvas, antialias: false, alpha: true, powerPreference: 'high-performance' }); } catch (e) { return; }
+  renderer.setPixelRatio(Math.min(devicePixelRatio, small ? 1 : 1.25)); // soft blob: full retina density costs 2-4x GPU for no visible gain
   const scene = new THREE.Scene(), cam = new THREE.PerspectiveCamera(45, 1, .1, 100); cam.position.z = 6;
   const noise = `vec3 mod289(vec3 x){return x-floor(x*(1.0/289.0))*289.0;}
 vec4 mod289(vec4 x){return x-floor(x*(1.0/289.0))*289.0;}
@@ -64,9 +64,9 @@ vec4 mv=modelViewMatrix*vec4(p,1.);vN=normalize(normalMatrix*normal);vV=-mv.xyz;
   const fs = `uniform vec3 uA,uB,uC;uniform float uAlpha;varying float vD;varying vec3 vN;varying vec3 vV;
 void main(){vec3 n=normalize(vN);float f=pow(1.-max(dot(n,normalize(vV)),0.),2.6);vec3 col=mix(uA,uB,smoothstep(-.25,.3,vD));
 col+=uC*f*1.15;col+=uC*pow(max(dot(n,normalize(vec3(-.4,.7,.6))),0.),24.)*.55;col+=uB*pow(max(dot(n,normalize(vec3(.6,-.5,.4))),0.),6.)*.35;gl_FragColor=vec4(col,uAlpha);}`;
-  const mesh = new THREE.Mesh(new THREE.IcosahedronGeometry(1.35, small ? 32 : 64), new THREE.ShaderMaterial({ uniforms: uni, vertexShader: vs, fragmentShader: fs }));
+  const mesh = new THREE.Mesh(new THREE.IcosahedronGeometry(1.35, small ? 18 : 30), new THREE.ShaderMaterial({ uniforms: uni, vertexShader: vs, fragmentShader: fs }));
   const group = new THREE.Group(); group.add(mesh); scene.add(group);
-  const N = small ? 700 : 1800, pos = new Float32Array(N * 3);
+  const N = small ? 400 : 1000, pos = new Float32Array(N * 3);
   for (let i = 0; i < N; i++) {
     const r = 2.5 + Math.random() * 6, t = Math.random() * Math.PI * 2, p = Math.acos(2 * Math.random() - 1);
     pos[i * 3] = r * Math.sin(p) * Math.cos(t); pos[i * 3 + 1] = r * Math.sin(p) * Math.sin(t); pos[i * 3 + 2] = r * Math.cos(p) - 2;
@@ -74,8 +74,8 @@ col+=uC*f*1.15;col+=uC*pow(max(dot(n,normalize(vec3(-.4,.7,.6))),0.),24.)*.55;co
   const pg = new THREE.BufferGeometry(); pg.setAttribute('position', new THREE.BufferAttribute(pos, 3));
   const pts = new THREE.Points(pg, new THREE.PointsMaterial({ size: .016, color: 0xefebe4, transparent: true, opacity: .35, depthWrite: false }));
   scene.add(pts);
-  const ring = new THREE.Mesh(new THREE.TorusGeometry(2.2, .006, 8, 200), new THREE.MeshBasicMaterial({ color: 0xff5a1f, transparent: true, opacity: .35 }));
-  const ring2 = new THREE.Mesh(new THREE.TorusGeometry(2.6, .004, 8, 200), new THREE.MeshBasicMaterial({ color: 0xefebe4, transparent: true, opacity: .14 }));
+  const ring = new THREE.Mesh(new THREE.TorusGeometry(2.2, .006, 4, 120), new THREE.MeshBasicMaterial({ color: 0xff5a1f, transparent: true, opacity: .35 }));
+  const ring2 = new THREE.Mesh(new THREE.TorusGeometry(2.6, .004, 4, 120), new THREE.MeshBasicMaterial({ color: 0xefebe4, transparent: true, opacity: .14 }));
   ring.rotation.x = 1.2; ring2.rotation.x = 1.6; ring2.rotation.y = .4; group.add(ring); group.add(ring2);
   function resize() { renderer.setSize(innerWidth, innerHeight, false); cam.aspect = innerWidth / innerHeight; cam.updateProjectionMatrix(); }
   resize(); addEventListener('resize', resize);

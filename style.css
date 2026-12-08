@@ -1045,3 +1045,18 @@ h1,h2,h3,h4{letter-spacing:-.02em}
 #overlay li:not(:has(.sister)) + li:has(.sister){margin-top:.5em}
 @media (max-width:900px){#overlay{justify-content:safe center}}
 @media (min-width:901px){#overlay{padding-top:84px;padding-bottom:16px}#overlay a.big{font-size:clamp(38px,min(9vw,9.2vh),132px)}}
+
+/* IVIA group switcher (same on all four sites) */
+.ivg{position:fixed;left:14px;bottom:14px;z-index:9990;font:500 13px/1.25 system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;color:#fff;text-transform:none;letter-spacing:0}
+.ivg summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:8px;min-height:40px;padding:0 14px 0 12px;border-radius:999px;background:rgba(12,14,20,.88);border:1px solid rgba(255,255,255,.18);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);box-shadow:0 6px 24px rgba(0,0,0,.28);user-select:none}
+.ivg summary::-webkit-details-marker{display:none}
+.ivg summary .ivg-d{width:8px;height:8px;border-radius:50%;background:#4f6bff;box-shadow:10px 0 0 #4f6bff;margin-right:10px}
+.ivg summary svg{width:14px;height:14px;fill:none;stroke:currentColor;stroke-width:2;transition:transform .25s}
+.ivg[open] summary svg{transform:rotate(180deg)}
+.ivg summary:focus-visible,.ivg a:focus-visible{outline:2px solid #8fb0ff;outline-offset:2px}
+.ivg-m{position:absolute;left:0;bottom:calc(100% + 8px);width:min(290px,calc(100vw - 28px));padding:6px;border-radius:14px;background:rgba(12,14,20,.97);border:1px solid rgba(255,255,255,.14);box-shadow:0 14px 40px rgba(0,0,0,.35)}
+.ivg-m a{display:block;padding:10px 12px;border-radius:9px;color:#fff;text-decoration:none;font-weight:600}
+.ivg-m a small{display:block;color:#9aa3b2;font-size:12px;font-weight:400;margin-top:2px}
+.ivg-m a:hover{background:rgba(255,255,255,.08)}
+.ivg-m a[aria-current]{background:rgba(79,107,255,.2)}
+@media print{.ivg{display:none}}
