@@ -1132,3 +1132,8 @@ h1,h2,h3,h4{letter-spacing:-.02em}
 
 /* menu scrolls on phones */
 #overlay{overscroll-behavior:contain;-webkit-overflow-scrolling:touch}
+
+/* hidden until the visitor scrolls (see chat script) */
+html.ivc-top #ivc-launch,html.ivc-top #ivc-tip{opacity:0!important;pointer-events:none!important}
+/* group pill: also waits for the first scroll, at every width, so it never covers hero buttons */
+.ivg{transition:opacity .35s}html.ivg-top .ivg:not([open]){opacity:0;pointer-events:none}

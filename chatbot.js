@@ -472,3 +472,6 @@ var IVIA_CHAT = {
   }
   if (D.body) start(); else D.addEventListener('DOMContentLoaded', start);
 })();
+
+/* chat button and group pill wait for the first scroll, so they never sit on the hero's buttons at any screen size */
+(function () { var H = document.documentElement; function f() { var top = scrollY < innerHeight * .2; H.classList.toggle('ivc-top', top); H.classList.toggle('ivg-top', top); } f(); addEventListener('scroll', f, { passive: true }); addEventListener('resize', f); })();
