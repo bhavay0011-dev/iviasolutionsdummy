@@ -1137,3 +1137,10 @@ h1,h2,h3,h4{letter-spacing:-.02em}
 html.ivc-top #ivc-launch,html.ivc-top #ivc-tip{opacity:0!important;pointer-events:none!important}
 /* group pill: also waits for the first scroll, at every width, so it never covers hero buttons */
 .ivg{transition:opacity .35s}html.ivg-top .ivg:not([open]){opacity:0;pointer-events:none}
+/* blog posts from the blog program: scrollable tables, numbered lists, sources */
+.prose ol{list-style:decimal}
+.prose .tbl{overflow-x:auto;margin:30px 0}
+.prose .tbl table{margin:0;min-width:560px}
+.prose .faq{margin-bottom:48px}
+.prose .sources{font-size:15px;overflow-wrap:anywhere}
+.prose .checked{font-size:14px;color:var(--muted)}
