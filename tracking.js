@@ -19,7 +19,7 @@ var IVIA_TRACKING = {
   CLARITY_ID:    'vr3gfchndq',   // Microsoft Clarity project ID, about 10 letters/numbers
   GOOGLE_ADS_ID: '',   // Optional: Google Ads tag ID, looks like 'AW-123456789'
   GOOGLE_ADS_LEAD_LABEL: '', // Optional: label of your Google Ads "lead" conversion, e.g. 'AbC-D_efGhIjKlMn'
-  GTM_ID:        ''    // Optional: Google Tag Manager container, 'GTM-XXXXXXX' (only if you use GTM)
+  GTM_ID:        'GTM-5KFW4RCM'    // Google Tag Manager container (account IVIA); the platform manages its tags. Keep GA4 out of GTM: GA4_ID above already sends page views
 };
 
 /* ---------- nothing below this line needs editing ---------- */
