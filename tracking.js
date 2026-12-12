@@ -15,7 +15,7 @@
    ===================================================================== */
 var IVIA_TRACKING = {
   GA4_ID:        'G-GDV2GVXPKS',   // Google Analytics 4 measurement ID, looks like 'G-ABC123XYZ9'
-  META_PIXEL_ID: '1299160462262289',   // Meta (Facebook & Instagram) Pixel ID, 15–16 digits
+  META_PIXEL_ID: '1090310874025270',   // Meta (Facebook & Instagram) Pixel ID, 15–16 digits
   CLARITY_ID:    'vr3gfchndq',   // Microsoft Clarity project ID, about 10 letters/numbers
   GOOGLE_ADS_ID: '',   // Optional: Google Ads tag ID, looks like 'AW-123456789'
   GOOGLE_ADS_LEAD_LABEL: '', // Optional: label of your Google Ads "lead" conversion, e.g. 'AbC-D_efGhIjKlMn'

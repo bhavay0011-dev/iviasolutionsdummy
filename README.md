@@ -27,7 +27,7 @@ Static website for **ivia marketing** (a brand of IVIA Marketing Solutions LLP).
 
 Tracking is **already switched on** with the same IDs as Bidvista:
 - GA4: `G-GDV2GVXPKS`
-- Meta Pixel: `1299160462262289`
+- Meta Pixel: `1090310874025270`
 - Clarity: `vr3gfchndq`
 
 Both websites therefore report into the same accounts. To tell them apart:
