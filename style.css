@@ -1047,7 +1047,7 @@ h1,h2,h3,h4{letter-spacing:-.02em}
 @media (min-width:901px){#overlay{padding-top:84px;padding-bottom:16px}#overlay a.big{font-size:clamp(38px,min(9vw,9.2vh),132px)}}
 
 
-/* IVIA Mix showcase (MMM page) */
+/* IVIA Suite showcase (MMM page) */
 .mx-shell{margin-top:56px;border-radius:24px;padding:clamp(16px,3vw,32px);background:linear-gradient(160deg,rgba(30,28,26,.92),rgba(12,11,11,.96));border:1px solid rgba(255,255,255,.12);box-shadow:0 50px 140px -50px rgba(255,90,31,.5)}
 .mx-top{display:flex;flex-wrap:wrap;gap:6px 16px;justify-content:space-between;font-size:12px;color:var(--muted);letter-spacing:.08em;margin-bottom:18px}
 .mx-top .ok{color:var(--lime)}
@@ -1100,7 +1100,7 @@ h1,h2,h3,h4{letter-spacing:-.02em}
 @media (max-width:1000px){.mx-feats{grid-template-columns:1fr 1fr}}
 @media (max-width:640px){.mx-feats{grid-template-columns:1fr}.mx-kpis{gap:8px}.mx-kpis span{padding:10px;font-size:11.5px}.mx-kpis b{font-size:20px}.mx-pr{grid-template-columns:1fr auto}.mx-pr .mx-pb{grid-column:1/-1;grid-row:2}.mx-l,.mx-v,.mx-tag{font-size:19px}}
 @media (prefers-reduced-motion:reduce){.mx-bar,.mx-pb i,.mx-pb b{transform:none!important;transition:none}.mx-a{opacity:1;transition:none}.mx-act,.mx-pred{stroke-dashoffset:0;transition:none}}
-/* end IVIA Mix showcase */
+/* end IVIA Suite showcase */
 
 /* phone: long hero button labels get the full row */
 @media (max-width:600px){.phero .cta-row{grid-template-columns:1fr}}
