@@ -4,10 +4,10 @@ Static website for **ivia marketing** (a brand of IVIA Marketing Solutions LLP).
 
 **New in v3**
 - **Bidvista by ivia**, ivia's marketplace AI (early access), is at `bidvista.html`. Visitors who type `iviasolutions.in/bidvista` land there automatically.
-- **Nine dedicated service pages**, each with its own free calculator, FAQ and process:
+- **Ten dedicated service pages**, each with its own free calculator, FAQ and process:
   - Meta Ads, Google Ads and Marketplaces (Amazon, Flipkart)
   - Creative, Social Media and SEO
-  - Websites, Analytics & Tracking, and Email & WhatsApp
+  - Websites, Analytics & Tracking, Marketing Mix Modelling, and Email & WhatsApp
 - **Ivvy, the chat assistant, on every page.**
   - It answers from ivia's own knowledge straight away, with no setup.
   - It can calculate bids and breakevens.
@@ -127,7 +127,7 @@ So you can see which campaign produced each lead, even before analytics is set u
 - **Pages:**
   - home and services
   - 10 service pages: `meta-ads`, `google-ads`, `marketplaces`, `creative`, `social-media`, `seo`, `websites`, `analytics-tracking`, `marketing-mix-modelling` (short link: `/mmm`), `email-whatsapp`
-  - `bidvista`, case studies, blog (15 articles), contact, privacy, landing and 404
+  - `bidvista`, case studies, blog (28 articles), contact, privacy, landing and 404
 - **Shared files:** `style.css` (design), `main.js` (motion and interactions), `tracking.js` (analytics and measurement), `chatbot.js` (Ivvy) and `chat-kb.js` (chat knowledge).
 - **Images:** `logo.png`, `logo-full.png`, `favicon.png`, `apple-touch-icon.png`, `og-image.jpg` and the two dashboard screenshots.
 
